@@ -17,6 +17,7 @@ LIMIT = 199
 
 
 def main():
+    assert len(POPUP) <= LIMIT, "popup must fit the one-line gate"
     line = " ".join(POPUP.split())[:LIMIT].rstrip()
     dest = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")
     try:
